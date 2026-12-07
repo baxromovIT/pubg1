@@ -1,0 +1,1585 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AETHER VAULT // PUBG — Original Taktik Akkauntlar Bozori</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Space Grotesk, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            sand: {
+              50: '#FBF9F5',
+              100: '#F4EFE6',
+              200: '#E8E0D2',
+            },
+            ink: {
+              900: '#111827',
+              700: '#374151',
+              500: '#6B7280',
+            },
+            cobalt: {
+              600: '#1D4ED8',
+              700: '#1E40AF',
+              50: '#EFF6FF',
+            },
+            crimson: {
+              600: '#DC2626',
+              700: '#B91C1C',
+              50: '#FEF2F2',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FBF9F5;
+      color: #111827;
+      overflow-x: hidden;
+    }
+
+    /* Yumshoq taktik panjara foni */
+    .sand-blueprint-bg {
+      background-color: #FBF9F5;
+      background-image:
+        radial-gradient(circle at 85% 18%, rgba(29, 78, 216, 0.08) 0%, transparent 42%),
+        radial-gradient(circle at 12% 80%, rgba(220, 38, 38, 0.07) 0%, transparent 42%),
+        linear-gradient(rgba(17, 24, 39, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(17, 24, 39, 0.035) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+    }
+
+    /* Glass Header */
+    .glass-sand-header {
+      background: rgba(251, 249, 245, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid #E8E0D2;
+    }
+
+    /* Akkaunt kartasi */
+    .vault-lot-card {
+      background: #FFFFFF;
+      border: 1px solid #E8E0D2;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .vault-lot-card:hover {
+      transform: translateY(-5px);
+      border-color: #1D4ED8;
+      box-shadow: 0 20px 35px -15px rgba(17, 24, 39, 0.14), 0 0 0 1px rgba(29, 78, 216, 0.12);
+    }
+
+    /* Ideal Kobalt Asosiy Tugma */
+    .btn-cobalt {
+      background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+      color: #FFFFFF;
+      font-weight: 700;
+      box-shadow: 0 6px 18px -4px rgba(29, 78, 216, 0.42);
+      transition: all 0.2s ease;
+    }
+    .btn-cobalt:hover {
+      background: linear-gradient(135deg, #1D4ED8 0%, #1E40AF 100%);
+      box-shadow: 0 10px 22px -4px rgba(29, 78, 216, 0.52);
+      transform: translateY(-1.5px);
+    }
+    .btn-cobalt:active {
+      transform: scale(0.97);
+    }
+
+    /* Ideal Qirmizi Taktik Tugma */
+    .btn-crimson {
+      background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+      color: #FFFFFF;
+      font-weight: 700;
+      box-shadow: 0 6px 18px -4px rgba(220, 38, 38, 0.38);
+      transition: all 0.2s ease;
+    }
+    .btn-crimson:hover {
+      background: linear-gradient(135deg, #DC2626 0%, #B91C1C 100%);
+      transform: translateY(-1.5px);
+    }
+    .btn-crimson:active {
+      transform: scale(0.97);
+    }
+
+    /* Ideal Ikkinchi Darajali Tugma */
+    .btn-sand-outline {
+      background: #FFFFFF;
+      color: #111827;
+      border: 1px solid #D6CEC0;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .btn-sand-outline:hover {
+      border-color: #111827;
+      background: #F4EFE6;
+      transform: translateY(-1.5px);
+    }
+    .btn-sand-outline:active {
+      transform: scale(0.97);
+    }
+
+    .modal-backdrop-sand {
+      background: rgba(17, 24, 39, 0.58);
+      backdrop-filter: blur(6px);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-cobalt-600 selection:text-white">
+
+  <!-- 1. YUQORI XIZMAT VA PROMOKOD LENTASI -->
+  <div class="bg-ink-900 text-sand-50 text-xs py-2.5 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 text-emerald-400 font-semibold">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Escrow Garant Tizimi Faol
+        </span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="hidden sm:inline text-slate-300">
+          Har bir lot 100% original protsedural grafik pasport va tekshiruvdan o'tgan
+        </span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <button onclick="copyPromo('VAULT10')" class="inline-flex items-center gap-1.5 bg-sand-50/10 hover:bg-sand-50/20 border border-sand-50/20 px-3 py-1 rounded-lg transition cursor-pointer">
+          <i class="fa-solid fa-ticket text-amber-400"></i>
+          <span>Promokod:</span>
+          <strong class="font-mono text-amber-300 tracking-wider">VAULT10</strong>
+          <span class="text-emerald-300 font-semibold">(-10%)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. STICKY HEADER -->
+  <header class="sticky top-0 z-40 glass-sand-header">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brend Logotipi -->
+      <a href="#" class="flex items-center gap-3 shrink-0 group">
+        <div class="w-11 h-11 rounded-2xl bg-ink-900 flex items-center justify-center shadow-md group-hover:bg-cobalt-600 transition">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L20 6.5V12.5C20 17.5 16.6 21.3 12 22.5C7.4 21.3 4 17.5 4 12.5V6.5L12 2Z" stroke="#FBF9F5" stroke-width="2" />
+            <path d="M12 7L15.5 13L12 17L8.5 13L12 7Z" fill="#3B82F6" />
+          </svg>
+        </div>
+        <div>
+          <div class="font-display font-bold text-xl sm:text-2xl tracking-tight text-ink-900 leading-none">
+            AETHER <span class="text-cobalt-600">VAULT</span> <span class="font-mono text-xs bg-crimson-50 text-crimson-600 border border-crimson-200 px-1.5 py-0.5 rounded ml-0.5">// PUBG</span>
+          </div>
+          <span class="block text-[11px] font-medium text-ink-500 mt-1">Taktik Akkauntlar &amp; Garant Markazi</span>
+        </div>
+      </a>
+
+      <!-- Asosiy Havolalar -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-ink-700">
+        <a href="#catalog" class="hover:text-cobalt-600 transition">Katalog</a>
+        <a href="#valuation" class="hover:text-cobalt-600 transition">Akkaunt Baholash</a>
+        <a href="#escrow-rules" class="hover:text-cobalt-600 transition">Garant Qoidasi</a>
+        <a href="#faq" class="hover:text-cobalt-600 transition">Savollar</a>
+      </nav>
+
+      <!-- O'ng Tomon Tugmalari -->
+      <div class="flex items-center gap-2.5">
+        <a href="#valuation" class="btn-sand-outline px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm flex items-center gap-2">
+          <i class="fa-solid fa-scale-balanced text-crimson-600"></i>
+          <span class="hidden sm:inline">Sotish / Baholash</span>
+        </a>
+
+        <button onclick="openSavedModal()" class="btn-sand-outline relative p-2.5 sm:px-3.5 sm:py-2.5 rounded-xl flex items-center gap-1.5 cursor-pointer" title="Saqlangan akkauntlar">
+          <i class="fa-regular fa-bookmark text-base"></i>
+          <span id="savedBadge" class="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-crimson-600 text-white text-[11px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <button onclick="toggleEscrowCart(true)" class="btn-cobalt relative px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm flex items-center gap-2 cursor-pointer">
+          <i class="fa-solid fa-shield-halved text-base"></i>
+          <span class="hidden sm:inline">Escrow Savatcha</span>
+          <span id="cartBadge" class="bg-white text-cobalt-700 font-mono px-2 py-0.5 rounded-md text-xs font-bold">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. ASOSIY HERO SEKSIYA (ORIGINAL CANVAS GRAFIKA BILAN) -->
+  <section class="sand-blueprint-bg py-12 lg:py-16 border-b border-sand-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Chap Matn Qismi -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cobalt-50 border border-cobalt-600/20 text-cobalt-700 text-xs sm:text-sm font-semibold">
+            <i class="fa-solid fa-compass-drafting"></i>
+            100% Original Protsedural Taktik Emblemalar &amp; Tekshirilgan Lotlar
+          </div>
+
+          <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[54px] leading-[1.08] tracking-tight text-ink-900">
+            PUBG Mobile <span class="text-cobalt-600">Elita Akkauntlar</span> Xavfsiz Xazinasi
+          </h1>
+
+          <p class="text-ink-700 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            <strong>AETHER VAULT // PUBG</strong> platformasida Conqueror unvonli, Mythic Fashion darajali va Glacier Max qurolli akkauntlarni shaffof narxlarda, to'liq bog'lanish nazorati va Escrow kafolati bilan xarid qiling.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-1">
+            <a href="#catalog" class="btn-cobalt px-7 py-3.5 rounded-2xl text-sm sm:text-base flex items-center gap-2">
+              <i class="fa-solid fa-layer-group"></i>
+              <span>Akkauntlarni Ko'rish</span>
+            </a>
+            <button onclick="openInspectorModal(1)" class="btn-sand-outline px-6 py-3.5 rounded-2xl text-sm sm:text-base flex items-center gap-2 cursor-pointer">
+              <i class="fa-solid fa-magnifying-glass-chart text-cobalt-600"></i>
+              <span>Flagman Lotni Tekshirish</span>
+            </button>
+          </div>
+
+          <!-- Ko'rsatkichlar -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-sand-200 max-w-lg mx-auto lg:mx-0">
+            <div class="bg-white rounded-2xl p-3.5 border border-sand-200">
+              <p class="font-mono font-bold text-2xl text-ink-900">1 850+</p>
+              <p class="text-xs text-ink-500 font-medium mt-0.5">Yopilgan Escrow bitim</p>
+            </div>
+            <div class="bg-white rounded-2xl p-3.5 border border-sand-200">
+              <p class="font-mono font-bold text-2xl text-cobalt-600">100%</p>
+              <p class="text-xs text-ink-500 font-medium mt-0.5">Toza bog'lanish</p>
+            </div>
+            <div class="bg-white rounded-2xl p-3.5 border border-sand-200">
+              <p class="font-mono font-bold text-2xl text-crimson-600">VAULT10</p>
+              <p class="text-xs text-ink-500 font-medium mt-0.5">10% promokod faol</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- O'ng Flagman Lot Kartasi (Maxsus Canvas Artwork) -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl border border-sand-200 p-4 shadow-xl shadow-ink-900/5">
+            <div class="flex items-center justify-between mb-3 px-1">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-crimson-50 text-crimson-600 border border-crimson-600/20 text-xs font-bold uppercase tracking-wider">
+                <i class="fa-solid fa-award"></i> Hafta Flagmani
+              </span>
+              <span class="font-mono text-xs font-bold text-ink-700 bg-sand-100 px-3 py-1 rounded-lg border border-sand-200">
+                LOT #AV-101
+              </span>
+            </div>
+
+            <div class="relative rounded-2xl overflow-hidden border border-sand-200 bg-ink-900">
+              <canvas id="heroVaultCanvas" class="w-full h-64 block"></canvas>
+              <div class="absolute top-3 left-3 flex gap-2">
+                <span class="font-mono text-xs font-bold bg-white/95 text-ink-900 px-2.5 py-1 rounded-lg shadow-sm">LVL 84</span>
+                <span class="font-mono text-xs font-bold bg-cobalt-600 text-white px-2.5 py-1 rounded-lg shadow-sm">CONQUEROR</span>
+              </div>
+              <div class="absolute bottom-3 left-3 right-3 bg-ink-900/85 backdrop-blur-md border border-white/15 rounded-xl p-3 text-white">
+                <p class="text-[11px] font-mono text-amber-300 uppercase tracking-wider">74 Mifik Skin • Glacier Lv.7 Max</p>
+                <h2 class="font-display font-bold text-lg sm:text-xl leading-snug mt-0.5">Aether Sovereign — Mythic Fashion &amp; Glacier</h2>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2.5 my-4 text-center">
+              <div class="bg-sand-50 border border-sand-200 rounded-xl p-2.5">
+                <span class="block text-[11px] text-ink-500 font-medium">Prokachka Qurol</span>
+                <span class="font-mono font-bold text-sm text-ink-900">12 ta (5 Max)</span>
+              </div>
+              <div class="bg-sand-50 border border-sand-200 rounded-xl p-2.5">
+                <span class="block text-[11px] text-ink-500 font-medium">Royal Pass</span>
+                <span class="font-mono font-bold text-sm text-cobalt-600">S14–C7S20</span>
+              </div>
+              <div class="bg-sand-50 border border-sand-200 rounded-xl p-2.5">
+                <span class="block text-[11px] text-ink-500 font-medium">Bog'lanish</span>
+                <span class="font-mono font-bold text-sm text-emerald-700">Toza Email</span>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 pt-3 border-t border-sand-200">
+              <div>
+                <span class="text-xs text-ink-500 line-through font-mono block">5 200 000 so'm</span>
+                <span class="font-mono font-bold text-xl sm:text-2xl text-ink-900">4 350 000 so'm</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="openInspectorModal(1)" class="btn-sand-outline px-3.5 py-2.5 rounded-xl text-xs font-bold cursor-pointer">
+                  Inspektor
+                </button>
+                <button onclick="addToCart(1)" class="btn-cobalt px-4 py-2.5 rounded-xl text-xs sm:text-sm cursor-pointer">
+                  <i class="fa-solid fa-cart-plus mr-1"></i> Savatchaga
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. KATALOG, QIDIRUV VA TARIFF / RANK FILTRLARI -->
+  <section id="catalog" class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-7">
+      <div>
+        <span class="font-mono text-xs font-bold uppercase tracking-widest text-cobalt-600">Tekshirilgan Akkauntlar</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-ink-900 mt-1">Akkauntlar Katalogi</h2>
+      </div>
+
+      <!-- Jonli Qidiruv va Saralash -->
+      <div class="flex flex-wrap items-center gap-3">
+        <div class="relative flex-1 sm:w-64">
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-ink-500 text-sm"></i>
+          <input
+            type="text"
+            id="searchInput"
+            oninput="updateCatalogView()"
+            placeholder="Glacier, Conqueror, ID qidirish..."
+            class="w-full bg-white border border-sand-200 focus:border-cobalt-600 rounded-xl pl-10 pr-4 py-2.5 text-sm text-ink-900 placeholder-ink-500 focus:outline-none"
+          />
+        </div>
+
+        <select id="sortSelect" onchange="updateCatalogView()" class="bg-white border border-sand-200 focus:border-cobalt-600 text-ink-900 font-semibold text-sm rounded-xl px-4 py-2.5 focus:outline-none cursor-pointer">
+          <option value="featured">Saralash: Tavsiya etilgan</option>
+          <option value="price-asc">Narx: Arzondan qimmatga</option>
+          <option value="price-desc">Narx: Qimmatdan arzonga</option>
+          <option value="mythic-desc">Mifik skinlar: Ko'pdan kamga</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Tier / Rank Filter Pills -->
+    <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-sand-200">
+      <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar">
+        <button onclick="setTierFilter('all')" data-tier="all" class="tier-pill px-4 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-ink-900 text-white">
+          Barcha Lotlar
+        </button>
+        <button onclick="setTierFilter('conqueror')" data-tier="conqueror" class="tier-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer bg-white text-ink-700 border border-sand-200 hover:border-cobalt-600 hover:text-cobalt-600">
+          <i class="fa-solid fa-trophy text-crimson-600 mr-1"></i> Conqueror
+        </button>
+        <button onclick="setTierFilter('mythic')" data-tier="mythic" class="tier-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer bg-white text-ink-700 border border-sand-200 hover:border-cobalt-600 hover:text-cobalt-600">
+          <i class="fa-solid fa-gem text-cobalt-600 mr-1"></i> Mythic Fashion
+        </button>
+        <button onclick="setTierFilter('glacier')" data-tier="glacier" class="tier-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer bg-white text-ink-700 border border-sand-200 hover:border-cobalt-600 hover:text-cobalt-600">
+          <i class="fa-solid fa-snowflake text-sky-600 mr-1"></i> Glacier Max
+        </button>
+        <button onclick="setTierFilter('budget')" data-tier="budget" class="tier-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer bg-white text-ink-700 border border-sand-200 hover:border-cobalt-600 hover:text-cobalt-600">
+          <i class="fa-solid fa-tag text-emerald-600 mr-1"></i> Budget Pro
+        </button>
+      </div>
+
+      <span id="catalogCounter" class="font-mono text-xs font-bold text-ink-500">8 ta lot ko'rsatilmoqda</span>
+    </div>
+
+    <!-- Akkauntlar Grid -->
+    <div id="accountsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- JavaScript orqali chiziladi -->
+    </div>
+
+    <!-- Bo'sh natija -->
+    <div id="emptyCatalog" class="hidden text-center py-16 bg-white rounded-3xl border border-sand-200 mt-4">
+      <div class="w-14 h-14 rounded-2xl bg-sand-100 text-ink-700 flex items-center justify-center text-xl mx-auto mb-3">
+        <i class="fa-solid fa-filter-circle-xmark"></i>
+      </div>
+      <h3 class="font-display font-bold text-lg text-ink-900">Mos akkaunt topilmadi</h3>
+      <p class="text-sm text-ink-500 mt-1 mb-4">Qidiruv so'zi yoki rank filtrini o'zgartirib ko'ring.</p>
+      <button onclick="resetCatalogFilters()" class="btn-cobalt px-5 py-2.5 rounded-xl text-sm cursor-pointer">
+        Filtrlarni tiklash
+      </button>
+    </div>
+  </section>
+
+  <!-- 5. AKKAUNT BAHOLASH VA SOTISH KALKULYATORI -->
+  <section id="valuation" class="py-14 bg-sand-100 border-y border-sand-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10">
+        <span class="font-mono text-xs font-bold uppercase tracking-widest text-crimson-600">Tezkor Baholash &amp; Vykup</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-ink-900 mt-1">Akkauntingiz Narxini Hisoblang</h2>
+        <p class="text-ink-700 text-sm sm:text-base mt-2">
+          Akkauntingiz darajasi, Mifik skinlar soni, prokachka qurol va rank unvonini tanlang — tizim taxminiy bozor bahosini bir zumda hisoblaydi.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-3xl border border-sand-200 p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-sm">
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-ink-500 mb-2">Akkaunt Leveli</label>
+            <select id="valLevel" onchange="calcValuation()" class="w-full bg-sand-50 border border-sand-200 focus:border-cobalt-600 rounded-xl px-4 py-3 text-sm font-semibold text-ink-900 focus:outline-none cursor-pointer">
+              <option value="180000">50 — 65 Level</option>
+              <option value="380000" selected>66 — 76 Level</option>
+              <option value="720000">77 — 85 Level</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-ink-500 mb-2">Mythic Fashion Darajasi</label>
+            <select id="valMythic" onchange="calcValuation()" class="w-full bg-sand-50 border border-sand-200 focus:border-cobalt-600 rounded-xl px-4 py-3 text-sm font-semibold text-ink-900 focus:outline-none cursor-pointer">
+              <option value="120000">1 — 15 Mifik</option>
+              <option value="480000" selected>16 — 45 Mifik</option>
+              <option value="1150000">46 — 70 Mifik (Mythic Fashion)</option>
+              <option value="2100000">70+ Mifik (Elita Kolleksiya)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-ink-500 mb-2">Glacier / Prokachka Qurol</label>
+            <select id="valWeapon" onchange="calcValuation()" class="w-full bg-sand-50 border border-sand-200 focus:border-cobalt-600 rounded-xl px-4 py-3 text-sm font-semibold text-ink-900 focus:outline-none cursor-pointer">
+              <option value="0">Prokachka yo'q</option>
+              <option value="450000">Glacier Lv.1 – Lv.3</option>
+              <option value="980000" selected>Glacier Lv.4 (Kill Message)</option>
+              <option value="1850000">Glacier Lv.7 (Max)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-ink-500 mb-2">Conqueror / Transport</label>
+            <select id="valRank" onchange="calcValuation()" class="w-full bg-sand-50 border border-sand-200 focus:border-cobalt-600 rounded-xl px-4 py-3 text-sm font-semibold text-ink-900 focus:outline-none cursor-pointer">
+              <option value="0">Ace / Oddiy transport</option>
+              <option value="420000" selected>Conqueror yoki Sport skin</option>
+              <option value="1250000">X-Suit + Superkar</option>
+            </select>
+          </div>
+
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-bold uppercase tracking-wider text-ink-500 mb-2">Telegram Username yoki Telefon</label>
+            <input type="text" id="valContact" placeholder="@username yoki +998 90 123 45 67" class="w-full bg-sand-50 border border-sand-200 focus:border-cobalt-600 rounded-xl px-4 py-3 text-sm text-ink-900 placeholder-ink-500 focus:outline-none" />
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-sand-50 border border-sand-200 rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-xs font-bold uppercase text-cobalt-600">Baholangan Qiymat</span>
+            <span class="text-xs font-bold bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-md">Tezkor To'lov</span>
+          </div>
+
+          <div id="valuationResult" class="font-mono font-bold text-3xl sm:text-4xl text-ink-900">2 280 000 so'm</div>
+          <p class="text-xs text-ink-500 leading-relaxed">
+            Video tekshiruvdan so'ng kelishilgan summa Uzcard, Humo, Click yoki Payme orqali o'tkazib beriladi.
+          </p>
+
+          <button onclick="submitValuationRequest()" class="btn-crimson w-full py-3.5 rounded-2xl text-sm flex items-center justify-center gap-2 cursor-pointer">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Baholash So'rovini Yuborish</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. GARANT QOIDALARI VA SAVOLLAR -->
+  <section id="escrow-rules" class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14">
+      <div class="bg-white border border-sand-200 rounded-3xl p-6">
+        <div class="w-11 h-11 rounded-2xl bg-cobalt-50 text-cobalt-600 flex items-center justify-center text-lg mb-4">
+          <i class="fa-solid fa-user-lock"></i>
+        </div>
+        <h3 class="font-display font-bold text-lg text-ink-900">1. Bog'lanish Tozaligi</h3>
+        <p class="text-sm text-ink-700 mt-1.5 leading-relaxed">
+          Har bir akkauntning eski bog'lanishlari tekshiriladi va xaridorga to'liq kirish huquqi topshiriladi.
+        </p>
+      </div>
+
+      <div class="bg-white border border-sand-200 rounded-3xl p-6">
+        <div class="w-11 h-11 rounded-2xl bg-crimson-50 text-crimson-600 flex items-center justify-center text-lg mb-4">
+          <i class="fa-solid fa-file-shield"></i>
+        </div>
+        <h3 class="font-display font-bold text-lg text-ink-900">2. Escrow Himoyasi</h3>
+        <p class="text-sm text-ink-700 mt-1.5 leading-relaxed">
+          Bitim yakunlangunga qadar shaffof chek raqami va tasdiqlangan ma'lumotlar bilan himoyalanadi.
+        </p>
+      </div>
+
+      <div class="bg-white border border-sand-200 rounded-3xl p-6">
+        <div class="w-11 h-11 rounded-2xl bg-sand-100 text-ink-900 flex items-center justify-center text-lg mb-4">
+          <i class="fa-solid fa-percent"></i>
+        </div>
+        <h3 class="font-display font-bold text-lg text-ink-900">3. VAULT10 Promokodi</h3>
+        <p class="text-sm text-ink-700 mt-1.5 leading-relaxed">
+          Savatchada <span class="font-mono font-bold text-cobalt-600">VAULT10</span> promokodini kiriting va umumiy xarid summasidan 10% chegirma oling.
+        </p>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div id="faq" class="max-w-3xl mx-auto">
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-ink-900 text-center mb-6">Ko'p Beriladigan Savollar</h2>
+      <div class="space-y-3">
+        <div class="bg-white border border-sand-200 rounded-2xl overflow-hidden">
+          <button onclick="toggleFaqItem(0)" class="w-full px-5 py-4 text-left font-bold text-sm sm:text-base text-ink-900 flex items-center justify-between cursor-pointer">
+            <span>Rasmlar nega har bir akkauntda boshqacha ko'rinadi?</span>
+            <i id="faqArrow0" class="fa-solid fa-chevron-down text-xs text-ink-500 transition-transform"></i>
+          </button>
+          <div id="faqContent0" class="hidden px-5 pb-4 text-sm text-ink-700 border-t border-sand-100 pt-3">
+            AETHER VAULT // PUBG saytidagi barcha taktik emblemalar va zirh qalqonlari HTML5 Canvas orqali har bir lotning ID raqami, ranki va darajasiga mos ravishda original tarzda chiziladi.
+          </div>
+        </div>
+
+        <div class="bg-white border border-sand-200 rounded-2xl overflow-hidden">
+          <button onclick="toggleFaqItem(1)" class="w-full px-5 py-4 text-left font-bold text-sm sm:text-base text-ink-900 flex items-center justify-between cursor-pointer">
+            <span>Akkaunt ichidagi qurol va skinlarni qanday ko'raman?</span>
+            <i id="faqArrow1" class="fa-solid fa-chevron-down text-xs text-ink-500 transition-transform"></i>
+          </button>
+          <div id="faqContent1" class="hidden px-5 pb-4 text-sm text-ink-700 border-t border-sand-100 pt-3">
+            Istalgan kartadagi <strong>Inspektor</strong> tugmasini bosing — prokachka qurollar, transportlar, RP tarixi va bog'lanish ma'lumotlari batafsil ochiladi.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-white border-t border-sand-200 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-ink-500">
+      <div class="font-display font-bold text-ink-900">
+        AETHER <span class="text-cobalt-600">VAULT</span> <span class="font-mono text-crimson-600">// PUBG</span>
+      </div>
+      <p>© 2026 AETHER VAULT // PUBG. Barcha huquqlar himoyalangan.</p>
+      <div class="font-mono text-xs text-ink-700">Promokod: <strong>VAULT10</strong> (-10%)</div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- ESCROW SAVATCHA DRAWER -->
+  <!-- ===================================================================== -->
+  <div id="cartOverlay" onclick="toggleEscrowCart(false)" class="fixed inset-0 z-50 modal-backdrop-sand hidden"></div>
+  <aside id="cartDrawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white border-l border-sand-200 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="p-5 border-b border-sand-200 flex items-center justify-between bg-sand-50">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-shield-halved text-cobalt-600 text-lg"></i>
+        <h3 class="font-display font-bold text-lg text-ink-900">Escrow Savatcha</h3>
+        <span id="drawerCountLabel" class="font-mono text-xs font-bold bg-cobalt-50 text-cobalt-700 px-2.5 py-0.5 rounded-full">0 ta</span>
+      </div>
+      <button onclick="toggleEscrowCart(false)" class="w-9 h-9 rounded-xl bg-white border border-sand-200 hover:bg-sand-100 text-ink-700 flex items-center justify-center cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div id="cartItemsList" class="flex-1 overflow-y-auto p-5 space-y-3.5"></div>
+
+    <div class="p-5 border-t border-sand-200 bg-sand-50 space-y-4">
+      <div class="flex gap-2">
+        <input type="text" id="promoCodeInput" placeholder="VAULT10" class="flex-1 bg-white border border-sand-200 focus:border-cobalt-600 rounded-xl px-3.5 py-2 text-sm font-mono uppercase text-ink-900 focus:outline-none" />
+        <button onclick="applyVaultPromo()" class="btn-sand-outline px-4 py-2 rounded-xl text-xs font-bold cursor-pointer">
+          Qo'llash
+        </button>
+      </div>
+
+      <div class="space-y-1.5 text-sm">
+        <div class="flex justify-between text-ink-500">
+          <span>Oraliq summa:</span>
+          <span id="cartSubtotalText" class="font-mono font-semibold text-ink-900">0 so'm</span>
+        </div>
+        <div id="promoDiscountLine" class="hidden flex justify-between text-emerald-700 font-semibold">
+          <span>Chegirma (VAULT10 -10%):</span>
+          <span id="cartDiscountText" class="font-mono">-0 so'm</span>
+        </div>
+        <div class="flex justify-between text-base font-bold text-ink-900 pt-2 border-t border-sand-200">
+          <span>Jami to'lov:</span>
+          <span id="cartTotalText" class="font-mono text-lg text-cobalt-600">0 so'm</span>
+        </div>
+      </div>
+
+      <button onclick="openEscrowModal()" class="btn-cobalt w-full py-3.5 rounded-2xl text-sm flex items-center justify-center gap-2 cursor-pointer">
+        <i class="fa-solid fa-lock"></i>
+        <span>Escrow Buyurtmani Rasmiylashtirish</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- AKKAUNT INSPEKTOR MODAL -->
+  <!-- ===================================================================== -->
+  <div id="inspectorModal" class="fixed inset-0 z-50 modal-backdrop-sand hidden flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white border border-sand-200 rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl my-8 relative">
+      <button onclick="closeInspectorModal()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-xl bg-white/95 hover:bg-crimson-600 text-ink-900 hover:text-white border border-sand-200 flex items-center justify-center transition cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="inspectorBody"></div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SAQLANGAN LOTLAR MODAL -->
+  <!-- ===================================================================== -->
+  <div id="savedModal" class="fixed inset-0 z-50 modal-backdrop-sand hidden flex items-center justify-center p-4">
+    <div class="bg-white border border-sand-200 rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl">
+      <div class="p-5 border-b border-sand-200 flex items-center justify-between bg-sand-50">
+        <h3 class="font-display font-bold text-lg text-ink-900 flex items-center gap-2">
+          <i class="fa-solid fa-bookmark text-crimson-600"></i> Saqlangan Akkauntlar
+        </h3>
+        <button onclick="closeSavedModal()" class="w-9 h-9 rounded-xl bg-white border border-sand-200 text-ink-700 flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="savedListContainer" class="p-5 max-h-96 overflow-y-auto space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- ESCROW BUYURTMA TASDIQLASH MODAL -->
+  <!-- ===================================================================== -->
+  <div id="escrowModal" class="fixed inset-0 z-50 modal-backdrop-sand hidden flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white border border-sand-200 rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl my-8">
+      <div class="p-5 border-b border-sand-200 flex items-center justify-between bg-sand-50">
+        <h3 class="font-display font-bold text-lg text-ink-900">Escrow Buyurtmani Tasdiqlash</h3>
+        <button onclick="closeEscrowModal()" class="w-9 h-9 rounded-xl bg-white border border-sand-200 text-ink-700 flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <form id="escrowForm" onsubmit="confirmEscrowOrder(event)" class="p-6 space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-ink-700 mb-1">Telegram (@username) *</label>
+          <input type="text" id="buyerTelegram" required placeholder="@azizbek_pubg" class="w-full bg-sand-50 border border-sand-200 focus:border-cobalt-600 rounded-xl px-4 py-2.5 text-sm text-ink-900 focus:outline-none" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-ink-700 mb-1">Telefon raqam *</label>
+          <input type="tel" id="buyerPhone" required placeholder="+998 90 123 45 67" class="w-full bg-sand-50 border border-sand-200 focus:border-cobalt-600 rounded-xl px-4 py-2.5 text-sm text-ink-900 focus:outline-none" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-ink-700 mb-1">To'lov usuli</label>
+          <div class="grid grid-cols-2 gap-2.5 text-xs font-semibold">
+            <label class="flex items-center gap-2 p-3 rounded-xl border border-sand-200 bg-sand-50 cursor-pointer has-[:checked]:border-cobalt-600 has-[:checked]:bg-cobalt-50">
+              <input type="radio" name="escrowPay" value="Click / Payme" checked class="accent-cobalt-600" /> Click / Payme
+            </label>
+            <label class="flex items-center gap-2 p-3 rounded-xl border border-sand-200 bg-sand-50 cursor-pointer has-[:checked]:border-cobalt-600 has-[:checked]:bg-cobalt-50">
+              <input type="radio" name="escrowPay" value="Uzcard / Humo" class="accent-cobalt-600" /> Uzcard / Humo
+            </label>
+            <label class="flex items-center gap-2 p-3 rounded-xl border border-sand-200 bg-sand-50 cursor-pointer has-[:checked]:border-cobalt-600 has-[:checked]:bg-cobalt-50">
+              <input type="radio" name="escrowPay" value="Visa / Mastercard" class="accent-cobalt-600" /> Visa / Mastercard
+            </label>
+            <label class="flex items-center gap-2 p-3 rounded-xl border border-sand-200 bg-sand-50 cursor-pointer has-[:checked]:border-cobalt-600 has-[:checked]:bg-cobalt-50">
+              <input type="radio" name="escrowPay" value="USDT (TRC20)" class="accent-cobalt-600" /> USDT (Crypto)
+            </label>
+          </div>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-cobalt-50 border border-cobalt-600/20 flex justify-between items-center">
+          <span class="text-sm font-semibold text-ink-700">Escrow summa:</span>
+          <span id="escrowModalTotal" class="font-mono font-bold text-xl text-cobalt-700">0 so'm</span>
+        </div>
+
+        <button type="submit" class="btn-cobalt w-full py-3.5 rounded-2xl text-sm cursor-pointer">
+          <i class="fa-solid fa-check-double mr-1.5"></i> Escrow Bitimni Ochish
+        </button>
+      </form>
+
+      <div id="escrowSuccessBox" class="hidden p-8 text-center space-y-4">
+        <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-3xl mx-auto">
+          <i class="fa-solid fa-shield-check"></i>
+        </div>
+        <h4 class="font-display font-bold text-2xl text-ink-900">Escrow Buyurtma Tasdiqlandi!</h4>
+        <p id="escrowSuccessSummary" class="text-sm text-ink-700 leading-relaxed"></p>
+        <div class="p-3.5 rounded-xl bg-sand-50 border border-sand-200 text-xs font-semibold text-ink-700">
+          Buyurtma kodi: <span id="escrowOrderCode" class="font-mono font-bold text-cobalt-600 text-sm">#AV-8820</span>
+        </div>
+        <button onclick="resetEscrowModal()" class="btn-cobalt w-full py-3 rounded-2xl text-sm cursor-pointer">
+          Katalogga Qaytish
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST BILDIRISHNOMA -->
+  <div id="toastStack" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2.5 pointer-events-none"></div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: ORIGINAL PROCEDURAL CANVAS ARTWORK & INTERAKTIV TIZIM -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. PUBG Mobile Akkauntlar Katalogi (8 ta noyob lot)
+    const vaultAccounts = [
+      {
+        id: 1,
+        code: "#AV-101",
+        title: "Aether Sovereign — Mythic Fashion & Glacier",
+        tier: "mythic",
+        tierLabel: "Mythic Fashion",
+        level: 84,
+        mythics: 74,
+        rank: "Conqueror",
+        rpHistory: "S14 – C7S20 (28x Max RP)",
+        binding: "Toza Email (O'zgartiriladi)",
+        price: 4350000,
+        oldPrice: 5200000,
+        accentA: "#1D4ED8",
+        accentB: "#38BDF8",
+        motif: "crown-shield",
+        weapons: [
+          "M416 Glacier — Lv.7 (Max + Hit Effect)",
+          "AKM Hellfire — Lv.5 (Kill Message)",
+          "AWM Field Commander — Lv.4",
+          "UMP45 Glacier — Lv.4 (Max)"
+        ],
+        vehicles: [
+          "Lamborghini Aventador SVJ (Kobalt)",
+          "McLaren 570S (Qora-Kum)",
+          "Taktik UAZ & Dacia Skinlari"
+        ]
+      },
+      {
+        id: 2,
+        code: "#AV-102",
+        title: "Crimson Vanguard — 3x Conqueror & Glacier Max",
+        tier: "conqueror",
+        tierLabel: "Conqueror",
+        level: 80,
+        mythics: 58,
+        rank: "Conqueror",
+        rpHistory: "S16 – C7S20 (24x Max RP)",
+        binding: "Twitter (X) + Toza Pochta",
+        price: 3450000,
+        oldPrice: 3980000,
+        accentA: "#DC2626",
+        accentB: "#F59E0B",
+        motif: "dragon-crest",
+        weapons: [
+          "M416 Glacier — Lv.7 (Max)",
+          "M762 Stray Rebellion — Lv.4",
+          "Kar98K Terror Fang — Lv.4"
+        ],
+        vehicles: [
+          "Sport UAZ Qirmizi Taktik",
+          "Bugi & Mototsikl Mifik Skinlari"
+        ]
+      },
+      {
+        id: 3,
+        code: "#AV-103",
+        title: "Frost Core — M416 Glacier Lv.7 + 44 Mifik",
+        tier: "glacier",
+        tierLabel: "Glacier Max",
+        level: 76,
+        mythics: 44,
+        rank: "Ace Dominator",
+        rpHistory: "C1S3 – C7S20 (18x RP)",
+        binding: "Toza Email",
+        price: 2590000,
+        oldPrice: 2950000,
+        accentA: "#0284C7",
+        accentB: "#A5F3FC",
+        motif: "frost-prism",
+        weapons: [
+          "M416 Glacier — Lv.7 (Max)",
+          "UMP45 Glacier — Lv.3",
+          "M24 Seven Seas — Lv.3"
+        ],
+        vehicles: [
+          "Muzli Dacia & UAZ To'plami",
+          "Parashyut & Ryukzak Mifiklari"
+        ]
+      },
+      {
+        id: 4,
+        code: "#AV-104",
+        title: "Cobalt Phantom — Mythic Fashion 62 Skin",
+        tier: "mythic",
+        tierLabel: "Mythic Fashion",
+        level: 78,
+        mythics: 62,
+        rank: "Ace Master",
+        rpHistory: "S18 – C7S20 (21x Max RP)",
+        binding: "Google Play + Email",
+        price: 3120000,
+        oldPrice: 3600000,
+        accentA: "#2563EB",
+        accentB: "#93C5FD",
+        motif: "aether-core",
+        weapons: [
+          "M416 The Fool — Lv.4 (Kill Message)",
+          "AKM Glacier — Lv.4",
+          "SCAR-L Water Blaster — Lv.3"
+        ],
+        vehicles: [
+          "Koenigsegg Jesko Taktik",
+          "Dacia va UAZ Max Skinlar"
+        ]
+      },
+      {
+        id: 5,
+        code: "#AV-105",
+        title: "Scarlet Apex — Conqueror Frame & M416 Lv.5",
+        tier: "conqueror",
+        tierLabel: "Conqueror",
+        level: 75,
+        mythics: 39,
+        rank: "Conqueror",
+        rpHistory: "C2S6 – C7S20 (15x RP)",
+        binding: "Toza Email",
+        price: 2150000,
+        oldPrice: 2500000,
+        accentA: "#B91C1C",
+        accentB: "#FCA5A5",
+        motif: "dragon-crest",
+        weapons: [
+          "M416 Glacier — Lv.5 (Kill Chat)",
+          "Vector Blood Tooth — Lv.3",
+          "Mini14 Deadeye — Lv.2"
+        ],
+        vehicles: [
+          "Qirmizi UAZ & Bugi",
+          "Conqueror Mavsumiy Emotsiyalar"
+        ]
+      },
+      {
+        id: 6,
+        code: "#AV-106",
+        title: "Glacier Strike — M416 Lv.4 + 27 Mifik",
+        tier: "glacier",
+        tierLabel: "Glacier Max",
+        level: 71,
+        mythics: 27,
+        rank: "Ace",
+        rpHistory: "C4S11 – C7S20 (10x RP)",
+        binding: "Twitter (X)",
+        price: 1380000,
+        oldPrice: 1620000,
+        accentA: "#0369A1",
+        accentB: "#7DD3FC",
+        motif: "frost-prism",
+        weapons: [
+          "M416 Glacier — Lv.4 (Kill Message)",
+          "M762 Unicorn — Lv.2"
+        ],
+        vehicles: [
+          "UAZ & Mototsikl Skinlari",
+          "27 ta Mifik kostyum va bosh kiyim"
+        ]
+      },
+      {
+        id: 7,
+        code: "#AV-107",
+        title: "Cadet Tactical — Budget Pro + 16 Mifik",
+        tier: "budget",
+        tierLabel: "Budget Pro",
+        level: 66,
+        mythics: 16,
+        rank: "Ace",
+        rpHistory: "C5S14 – C7S20 (7x RP)",
+        binding: "Toza Email",
+        price: 740000,
+        oldPrice: 890000,
+        accentA: "#1D4ED8",
+        accentB: "#F59E0B",
+        motif: "crown-shield",
+        weapons: [
+          "M416 Glacier — Lv.2",
+          "40+ oddiy qurol skinlari"
+        ],
+        vehicles: [
+          "Asosiy transport skinlari",
+          "Boshlang'ich turnir va reyting uchun qulay"
+        ]
+      },
+      {
+        id: 8,
+        code: "#AV-108",
+        title: "Sandstorm Striker — Budget Pro + 12 Mifik",
+        tier: "budget",
+        tierLabel: "Budget Pro",
+        level: 62,
+        mythics: 12,
+        rank: "Crown",
+        rpHistory: "C6S17 – C7S20 (5x RP)",
+        binding: "Google Play",
+        price: 520000,
+        oldPrice: 640000,
+        accentA: "#DC2626",
+        accentB: "#1D4ED8",
+        motif: "aether-core",
+        weapons: [
+          "M416 Glacier — Lv.1",
+          "30+ qurol va granata skinlari"
+        ],
+        vehicles: [
+          "Dacia & UAZ skinlari",
+          "Arzon va toza bog'lanishli akkaunt"
+        ]
+      }
+    ];
+
+    // 2. HTML5 CANVAS ORIGINAL PROCEDURAL ARTWORK GENERATOR
+    // Har bir lot uchun noyob geometrik zirh, kristal, gerb va taktik chizmalar chizadi
+    function renderOriginalArtwork(canvas, account, isCompact = false) {
+      if (!canvas) return;
+      const rect = canvas.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const width = Math.max(rect.width || 320, 180);
+      const height = Math.max(rect.height || (isCompact ? 176 : 256), 140);
+
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+
+      const ctx = canvas.getContext("2d");
+      ctx.save();
+      ctx.scale(dpr, dpr);
+
+      // Fond gradienti (chuqur taktik obsidian-kobalt)
+      const bgGrad = ctx.createLinearGradient(0, 0, width, height);
+      bgGrad.addColorStop(0, "#0F172A");
+      bgGrad.addColorStop(0.55, "#1E293B");
+      bgGrad.addColorStop(1, "#090D16");
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, width, height);
+
+      // Rangli nur halqalari (account ranglariga mos)
+      const glow1 = ctx.createRadialGradient(width * 0.25, height * 0.35, 8, width * 0.25, height * 0.35, Math.max(width, height) * 0.55);
+      glow1.addColorStop(0, account.accentA + "88");
+      glow1.addColorStop(1, "rgba(15, 23, 42, 0)");
+      ctx.fillStyle = glow1;
+      ctx.fillRect(0, 0, width, height);
+
+      const glow2 = ctx.createRadialGradient(width * 0.78, height * 0.65, 6, width * 0.78, height * 0.65, Math.max(width, height) * 0.45);
+      glow2.addColorStop(0, account.accentB + "55");
+      glow2.addColorStop(1, "rgba(15, 23, 42, 0)");
+      ctx.fillStyle = glow2;
+      ctx.fillRect(0, 0, width, height);
+
+      // Taktik o'lchov chiziqlari
+      ctx.strokeStyle = "rgba(255, 255, 255, 0.06)";
+      ctx.lineWidth = 1;
+      const step = isCompact ? 24 : 32;
+      for (let x = step; x < width; x += step) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, height);
+        ctx.stroke();
+      }
+      for (let y = step; y < height; y += step) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(width, y);
+        ctx.stroke();
+      }
+
+      // Markaziy taktik gerb / qalqon / kristal kompozitsiyasi
+      const cx = width * (isCompact ? 0.5 : 0.65);
+      const cy = height * (isCompact ? 0.46 : 0.45);
+      const radius = Math.min(width, height) * (isCompact ? 0.28 : 0.32);
+
+      // Tashqi geometrik halqa
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate((account.id * 22.5) * Math.PI / 180);
+      ctx.strokeStyle = account.accentB + "99";
+      ctx.lineWidth = 2;
+      ctx.setLineDash([8, 6]);
+      ctx.beginPath();
+      ctx.arc(0, 0, radius * 1.18, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+
+      // Motif turiga qarab maxsus vektor-protsedural chizma
+      ctx.save();
+      ctx.translate(cx, cy);
+
+      if (account.motif === "crown-shield") {
+        // Zirh qalqoni + toj kristali
+        const shieldGrad = ctx.createLinearGradient(0, -radius, 0, radius);
+        shieldGrad.addColorStop(0, account.accentB);
+        shieldGrad.addColorStop(1, account.accentA);
+        ctx.fillStyle = shieldGrad;
+        ctx.beginPath();
+        ctx.moveTo(0, -radius);
+        ctx.lineTo(radius * 0.85, -radius * 0.52);
+        ctx.lineTo(radius * 0.68, radius * 0.45);
+        ctx.lineTo(0, radius * 1.05);
+        ctx.lineTo(-radius * 0.68, radius * 0.45);
+        ctx.lineTo(-radius * 0.85, -radius * 0.52);
+        ctx.closePath();
+        ctx.fill();
+        ctx.strokeStyle = "#FFFFFF";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        // Ichki romb emblema
+        ctx.fillStyle = "#0F172A";
+        ctx.beginPath();
+        ctx.moveTo(0, -radius * 0.45);
+        ctx.lineTo(radius * 0.36, 0);
+        ctx.lineTo(0, radius * 0.45);
+        ctx.lineTo(-radius * 0.36, 0);
+        ctx.closePath();
+        ctx.fill();
+      } else if (account.motif === "dragon-crest") {
+        // O'tkir qilich-qanot qalqoni
+        ctx.fillStyle = account.accentA;
+        ctx.beginPath();
+        ctx.moveTo(0, -radius * 1.05);
+        ctx.lineTo(radius * 0.95, -radius * 0.15);
+        ctx.lineTo(radius * 0.45, radius * 0.95);
+        ctx.lineTo(0, radius * 0.55);
+        ctx.lineTo(-radius * 0.45, radius * 0.95);
+        ctx.lineTo(-radius * 0.95, -radius * 0.15);
+        ctx.closePath();
+        ctx.fill();
+        ctx.strokeStyle = account.accentB;
+        ctx.lineWidth = 2.5;
+        ctx.stroke();
+
+        ctx.fillStyle = account.accentB;
+        ctx.beginPath();
+        ctx.arc(0, -radius * 0.05, radius * 0.28, 0, Math.PI * 2);
+        ctx.fill();
+      } else if (account.motif === "frost-prism") {
+        // Muzli olti burchakli kristal (Glacier uslubi)
+        const prismGrad = ctx.createLinearGradient(-radius, -radius, radius, radius);
+        prismGrad.addColorStop(0, "#E0F2FE");
+        prismGrad.addColorStop(0.5, account.accentB);
+        prismGrad.addColorStop(1, account.accentA);
+        ctx.fillStyle = prismGrad;
+        ctx.beginPath();
+        for (let i = 0; i < 6; i++) {
+          const ang = (i * Math.PI) / 3 - Math.PI / 2;
+          const px = Math.cos(ang) * radius * 0.92;
+          const py = Math.sin(ang) * radius * 0.92;
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+        ctx.fill();
+        ctx.strokeStyle = "#FFFFFF";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        // Kristal qirralari
+        ctx.strokeStyle = "rgba(15, 23, 42, 0.45)";
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(-radius * 0.65, 0);
+        ctx.lineTo(radius * 0.65, 0);
+        ctx.moveTo(0, -radius * 0.75);
+        ctx.lineTo(0, radius * 0.75);
+        ctx.stroke();
+      } else {
+        // Aether Core yadro emblema
+        ctx.strokeStyle = account.accentB;
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(0, -radius);
+        ctx.lineTo(radius, 0);
+        ctx.lineTo(0, radius);
+        ctx.lineTo(-radius, 0);
+        ctx.closePath();
+        ctx.stroke();
+
+        ctx.fillStyle = account.accentA;
+        ctx.beginPath();
+        ctx.arc(0, 0, radius * 0.52, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = "#FFFFFF";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      // Pastki texnik kod belgilari
+      ctx.fillStyle = "rgba(255, 255, 255, 0.65)";
+      ctx.font = `700 ${isCompact ? 10 : 12}px "JetBrains Mono", monospace`;
+      ctx.fillText(`MYTHIC×${account.mythics} • ${account.rank.toUpperCase()}`, 14, height - 14);
+
+      ctx.restore();
+    }
+
+    function drawAllVaultArtworks() {
+      const heroCanvas = document.getElementById("heroVaultCanvas");
+      if (heroCanvas) {
+        renderOriginalArtwork(heroCanvas, vaultAccounts[0], false);
+      }
+
+      document.querySelectorAll("[data-lot-canvas]").forEach((canvas) => {
+        const lotId = Number(canvas.getAttribute("data-lot-canvas"));
+        const lot = vaultAccounts.find((item) => item.id === lotId);
+        if (lot) {
+          renderOriginalArtwork(canvas, lot, true);
+        }
+      });
+    }
+
+    // 3. HOLAT (STATE) VA YORDAMCHI FUNKSIYALAR
+    let activeTier = "all";
+    let escrowCart = [];
+    let savedIds = [1, 3];
+    let promoApplied = false;
+
+    function formatSum(amount) {
+      return Math.round(amount).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " so'm";
+    }
+
+    function showNotice(text, type = "info") {
+      const stack = document.getElementById("toastStack");
+      const toast = document.createElement("div");
+      const borderColor = type === "success" ? "border-emerald-600" : type === "error" ? "border-crimson-600" : "border-cobalt-600";
+      const iconClass = type === "success" ? "fa-circle-check text-emerald-600" : type === "error" ? "fa-circle-exclamation text-crimson-600" : "fa-circle-info text-cobalt-600";
+
+      toast.className = `bg-white border-l-4 ${borderColor} border border-sand-200 text-ink-900 px-4 py-3 rounded-2xl shadow-xl flex items-center gap-2.5 text-xs sm:text-sm font-semibold max-w-sm pointer-events-auto transition-all duration-300`;
+      toast.innerHTML = `<i class="fa-solid ${iconClass} text-base"></i><span>${text}</span>`;
+      stack.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = "0";
+        toast.style.transform = "translateX(20px)";
+        setTimeout(() => toast.remove(), 300);
+      }, 2800);
+    }
+
+    function copyPromo(code) {
+      const temp = document.createElement("textarea");
+      temp.value = code;
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand("copy");
+        showNotice(`Promokod nusxalandi: ${code} (-10% chegirma)`, "success");
+      } catch (err) {
+        showNotice(`Promokod: ${code}`, "info");
+      }
+      document.body.removeChild(temp);
+    }
+
+    // 4. KATALOG FILTRLASH VA CHIZISH
+    function setTierFilter(tier) {
+      activeTier = tier;
+      document.querySelectorAll(".tier-pill").forEach((btn) => {
+        const isSelected = btn.getAttribute("data-tier") === tier;
+        if (isSelected) {
+          btn.className = "tier-pill px-4 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer bg-ink-900 text-white";
+        } else {
+          btn.className = "tier-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition cursor-pointer bg-white text-ink-700 border border-sand-200 hover:border-cobalt-600 hover:text-cobalt-600";
+        }
+      });
+      updateCatalogView();
+    }
+
+    function resetCatalogFilters() {
+      document.getElementById("searchInput").value = "";
+      document.getElementById("sortSelect").value = "featured";
+      setTierFilter("all");
+    }
+
+    function updateCatalogView() {
+      const query = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+      const sortBy = document.getElementById("sortSelect").value;
+
+      let list = vaultAccounts.filter((item) => {
+        const matchesTier = activeTier === "all" || item.tier === activeTier;
+        const matchesQuery =
+          !query ||
+          item.title.toLowerCase().includes(query) ||
+          item.code.toLowerCase().includes(query) ||
+          item.rank.toLowerCase().includes(query) ||
+          item.weapons.some((w) => w.toLowerCase().includes(query));
+        return matchesTier && matchesQuery;
+      });
+
+      if (sortBy === "price-asc") {
+        list.sort((a, b) => a.price - b.price);
+      } else if (sortBy === "price-desc") {
+        list.sort((a, b) => b.price - a.price);
+      } else if (sortBy === "mythic-desc") {
+        list.sort((a, b) => b.mythics - a.mythics);
+      }
+
+      const grid = document.getElementById("accountsGrid");
+      const emptyBox = document.getElementById("emptyCatalog");
+      const counter = document.getElementById("catalogCounter");
+
+      counter.textContent = `${list.length} ta lot ko'rsatilmoqda`;
+
+      if (list.length === 0) {
+        grid.innerHTML = "";
+        emptyBox.classList.remove("hidden");
+        return;
+      }
+
+      emptyBox.classList.add("hidden");
+      grid.innerHTML = list
+        .map((acc) => {
+          const isSaved = savedIds.includes(acc.id);
+          return `
+            <article class="vault-lot-card rounded-3xl overflow-hidden flex flex-col">
+              <div class="relative h-44 bg-ink-900 border-b border-sand-200">
+                <canvas data-lot-canvas="${acc.id}" class="w-full h-full block"></canvas>
+                <span class="absolute top-3 left-3 font-mono text-[11px] font-bold bg-white/95 text-ink-900 px-2.5 py-0.5 rounded-md shadow-sm">
+                  ${acc.code}
+                </span>
+                <button
+                  onclick="toggleSaved(${acc.id})"
+                  class="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/95 hover:bg-white text-ink-900 flex items-center justify-center shadow-sm transition cursor-pointer"
+                  title="Saqlash"
+                >
+                  <i class="${isSaved ? "fa-solid text-crimson-600" : "fa-regular text-ink-700"} fa-bookmark text-xs"></i>
+                </button>
+              </div>
+
+              <div class="p-4 flex-1 flex flex-col justify-between space-y-4">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-[11px] font-mono font-bold text-cobalt-600 uppercase">
+                    <span>${acc.tierLabel}</span>
+                    <span class="text-ink-500">LVL ${acc.level}</span>
+                  </div>
+                  <h3 class="font-display font-bold text-base text-ink-900 mt-1 line-clamp-2 leading-snug">${acc.title}</h3>
+                  <p class="text-xs text-ink-500 mt-1.5">${acc.weapons[0]}</p>
+                </div>
+
+                <div class="pt-3 border-t border-sand-100 space-y-3">
+                  <div class="flex items-baseline justify-between">
+                    <span class="font-mono font-bold text-base sm:text-lg text-ink-900">${formatSum(acc.price)}</span>
+                    <span class="font-mono text-[11px] text-ink-500 line-through">${formatSum(acc.oldPrice)}</span>
+                  </div>
+
+                  <div class="grid grid-cols-2 gap-2">
+                    <button onclick="openInspectorModal(${acc.id})" class="btn-sand-outline py-2 rounded-xl text-xs cursor-pointer">
+                      Inspektor
+                    </button>
+                    <button onclick="addToCart(${acc.id})" class="btn-cobalt py-2 rounded-xl text-xs cursor-pointer">
+                      <i class="fa-solid fa-plus mr-1"></i> Savatcha
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+
+      drawAllVaultArtworks();
+    }
+
+    // 5. AKKAUNT INSPEKTOR MODAL
+    function openInspectorModal(id) {
+      const acc = vaultAccounts.find((item) => item.id === id);
+      if (!acc) return;
+
+      const modal = document.getElementById("inspectorModal");
+      const body = document.getElementById("inspectorBody");
+
+      body.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-12">
+          <div class="md:col-span-5 bg-ink-900 p-4 flex flex-col justify-between">
+            <div>
+              <span class="font-mono text-xs font-bold text-amber-300 uppercase">${acc.code} • ${acc.rank}</span>
+              <h3 class="font-display font-bold text-xl text-white mt-1">${acc.title}</h3>
+              <canvas id="inspectorCanvas" class="w-full h-44 rounded-2xl mt-3 border border-white/10 block"></canvas>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-white/10 text-xs text-slate-300 space-y-1.5">
+              <div class="flex justify-between"><span>Daraja:</span><strong class="font-mono text-white">LVL ${acc.level}</strong></div>
+              <div class="flex justify-between"><span>Mifik skinlar:</span><strong class="font-mono text-amber-300">${acc.mythics} ta</strong></div>
+              <div class="flex justify-between"><span>Bog'lanish:</span><strong class="text-emerald-300">${acc.binding}</strong></div>
+            </div>
+          </div>
+
+          <div class="md:col-span-7 p-6 space-y-5">
+            <div>
+              <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-cobalt-600 mb-2">
+                <i class="fa-solid fa-crosshairs mr-1"></i> Prokachka Qurollar
+              </h4>
+              <ul class="space-y-1.5 text-sm text-ink-700">
+                ${acc.weapons.map((w) => `<li class="flex items-center gap-2"><i class="fa-solid fa-check text-cobalt-600 text-xs"></i><span>${w}</span></li>`).join("")}
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-crimson-600 mb-2">
+                <i class="fa-solid fa-car-side mr-1"></i> Transport va RP Tarixi
+              </h4>
+              <ul class="space-y-1.5 text-sm text-ink-700">
+                ${acc.vehicles.map((v) => `<li class="flex items-center gap-2"><i class="fa-solid fa-circle-dot text-crimson-600 text-[10px]"></i><span>${v}</span></li>`).join("")}
+                <li class="flex items-center gap-2 text-ink-900 font-medium"><i class="fa-solid fa-clock-rotate-left text-ink-500 text-xs"></i><span>RP Tarixi: ${acc.rpHistory}</span></li>
+              </ul>
+            </div>
+
+            <div class="pt-4 border-t border-sand-200 flex items-center justify-between gap-3">
+              <div>
+                <span class="text-xs text-ink-500 block">Lot narxi:</span>
+                <span class="font-mono font-bold text-2xl text-ink-900">${formatSum(acc.price)}</span>
+              </div>
+              <button onclick="addToCart(${acc.id}); closeInspectorModal();" class="btn-cobalt px-6 py-3 rounded-2xl text-sm cursor-pointer">
+                <i class="fa-solid fa-shield-halved mr-1.5"></i> Escrow Savatchaga Qo'shish
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove("hidden");
+      setTimeout(() => {
+        renderOriginalArtwork(document.getElementById("inspectorCanvas"), acc, true);
+      }, 20);
+    }
+
+    function closeInspectorModal() {
+      document.getElementById("inspectorModal").classList.add("hidden");
+    }
+
+    // 6. SAQLANGAN LOTLAR (SAVED / BOOKMARK)
+    function toggleSaved(id) {
+      const idx = savedIds.indexOf(id);
+      if (idx === -1) {
+        savedIds.push(id);
+        showNotice("Akkaunt saqlangan ro'yxatga qo'shildi", "success");
+      } else {
+        savedIds.splice(idx, 1);
+        showNotice("Akkaunt saqlanganlardan olib tashlandi", "info");
+      }
+      updateSavedBadge();
+      updateCatalogView();
+    }
+
+    function updateSavedBadge() {
+      document.getElementById("savedBadge").textContent = savedIds.length;
+    }
+
+    function openSavedModal() {
+      const container = document.getElementById("savedListContainer");
+      const items = vaultAccounts.filter((item) => savedIds.includes(item.id));
+
+      if (items.length === 0) {
+        container.innerHTML = `<p class="text-center text-sm text-ink-500 py-8">Hozircha saqlangan akkauntlar yo'q.</p>`;
+      } else {
+        container.innerHTML = items
+          .map(
+            (acc) => `
+          <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-sand-50 border border-sand-200">
+            <div>
+              <span class="font-mono text-xs font-bold text-cobalt-600">${acc.code} • LVL ${acc.level}</span>
+              <h4 class="font-display font-bold text-sm text-ink-900">${acc.title}</h4>
+              <span class="font-mono text-xs font-bold text-ink-700">${formatSum(acc.price)}</span>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button onclick="addToCart(${acc.id}); closeSavedModal();" class="btn-cobalt px-3 py-2 rounded-xl text-xs cursor-pointer">Qo'shish</button>
+              <button onclick="toggleSaved(${acc.id}); openSavedModal();" class="w-8 h-8 rounded-xl bg-white border border-sand-200 text-crimson-600 flex items-center justify-center cursor-pointer"><i class="fa-solid fa-trash-can text-xs"></i></button>
+            </div>
+          </div>
+        `
+          )
+          .join("");
+      }
+
+      document.getElementById("savedModal").classList.remove("hidden");
+    }
+
+    function closeSavedModal() {
+      document.getElementById("savedModal").classList.add("hidden");
+    }
+
+    // 7. ESCROW SAVATCHA, MIQDOR NAZORATI VA VAULT10 PROMOKODI
+    function toggleEscrowCart(open) {
+      const drawer = document.getElementById("cartDrawer");
+      const overlay = document.getElementById("cartOverlay");
+      if (open) {
+        overlay.classList.remove("hidden");
+        setTimeout(() => drawer.classList.remove("translate-x-full"), 10);
+      } else {
+        drawer.classList.add("translate-x-full");
+        setTimeout(() => overlay.classList.add("hidden"), 280);
+      }
+    }
+
+    function addToCart(id) {
+      const acc = vaultAccounts.find((item) => item.id === id);
+      if (!acc) return;
+
+      const existing = escrowCart.find((entry) => entry.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        escrowCart.push({ ...acc, qty: 1 });
+      }
+      renderEscrowCart();
+      showNotice(`${acc.code} Escrow savatchaga qo'shildi`, "success");
+    }
+
+    function changeCartQty(id, delta) {
+      const idx = escrowCart.findIndex((entry) => entry.id === id);
+      if (idx === -1) return;
+      escrowCart[idx].qty += delta;
+      if (escrowCart[idx].qty <= 0) {
+        escrowCart.splice(idx, 1);
+      }
+      renderEscrowCart();
+    }
+
+    function removeFromCart(id) {
+      escrowCart = escrowCart.filter((entry) => entry.id !== id);
+      renderEscrowCart();
+    }
+
+    function applyVaultPromo() {
+      const code = (document.getElementById("promoCodeInput").value || "").trim().toUpperCase();
+      if (code === "VAULT10") {
+        promoApplied = true;
+        renderEscrowCart();
+        showNotice("VAULT10 promokodi qo'llandi: 10% chegirma!", "success");
+      } else {
+        promoApplied = false;
+        renderEscrowCart();
+        showNotice("Noto'g'ri promokod. VAULT10 ni sinab ko'ring.", "error");
+      }
+    }
+
+    function getCartTotals() {
+      const subtotal = escrowCart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const discount = promoApplied ? Math.round(subtotal * 0.1) : 0;
+      const total = Math.max(subtotal - discount, 0);
+      const count = escrowCart.reduce((sum, item) => sum + item.qty, 0);
+      return { subtotal, discount, total, count };
+    }
+
+    function renderEscrowCart() {
+      const list = document.getElementById("cartItemsList");
+      const { subtotal, discount, total, count } = getCartTotals();
+
+      document.getElementById("cartBadge").textContent = count;
+      document.getElementById("drawerCountLabel").textContent = `${count} ta`;
+      document.getElementById("cartSubtotalText").textContent = formatSum(subtotal);
+      document.getElementById("cartTotalText").textContent = formatSum(total);
+
+      const discountLine = document.getElementById("promoDiscountLine");
+      if (discount > 0) {
+        discountLine.classList.remove("hidden");
+        document.getElementById("cartDiscountText").textContent = "-" + formatSum(discount);
+      } else {
+        discountLine.classList.add("hidden");
+      }
+
+      if (escrowCart.length === 0) {
+        list.innerHTML = `
+          <div class="text-center py-14">
+            <i class="fa-solid fa-shield text-3xl text-sand-200 mb-3"></i>
+            <p class="font-display font-bold text-ink-900">Escrow savatcha bo'sh</p>
+            <p class="text-xs text-ink-500 mt-1">Katalogdan istalgan PUBG akkauntni tanlang.</p>
+          </div>
+        `;
+        return;
+      }
+
+      list.innerHTML = escrowCart
+        .map(
+          (item) => `
+        <div class="p-3.5 rounded-2xl bg-sand-50 border border-sand-200 space-y-2.5">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <span class="font-mono text-[11px] font-bold text-cobalt-600">${item.code} • LVL ${item.level}</span>
+              <h4 class="font-display font-bold text-sm text-ink-900">${item.title}</h4>
+            </div>
+            <button onclick="removeFromCart(${item.id})" class="text-ink-500 hover:text-crimson-600 text-xs cursor-pointer"><i class="fa-solid fa-xmark"></i></button>
+          </div>
+
+          <div class="flex items-center justify-between pt-1">
+            <div class="inline-flex items-center gap-2 bg-white border border-sand-200 rounded-xl px-2 py-1">
+              <button onclick="changeCartQty(${item.id}, -1)" class="w-6 h-6 rounded-lg hover:bg-sand-100 text-xs font-bold cursor-pointer">-</button>
+              <span class="font-mono text-xs font-bold px-1">${item.qty}</span>
+              <button onclick="changeCartQty(${item.id}, 1)" class="w-6 h-6 rounded-lg hover:bg-sand-100 text-xs font-bold cursor-pointer">+</button>
+            </div>
+            <span class="font-mono text-sm font-bold text-ink-900">${formatSum(item.price * item.qty)}</span>
+          </div>
+        </div>
+      `
+        )
+        .join("");
+    }
+
+    // 8. ESCROW BUYURTMA MODAL
+    function openEscrowModal() {
+      if (escrowCart.length === 0) {
+        showNotice("Avval savatchaga kamida 1 ta akkaunt qo'shing", "error");
+        return;
+      }
+      const { total } = getCartTotals();
+      document.getElementById("escrowModalTotal").textContent = formatSum(total);
+      document.getElementById("escrowForm").classList.remove("hidden");
+      document.getElementById("escrowSuccessBox").classList.add("hidden");
+      document.getElementById("escrowModal").classList.remove("hidden");
+    }
+
+    function closeEscrowModal() {
+      document.getElementById("escrowModal").classList.add("hidden");
+    }
+
+    function confirmEscrowOrder(e) {
+      e.preventDefault();
+      const tg = document.getElementById("buyerTelegram").value.trim();
+      const method = document.querySelector('input[name="escrowPay"]:checked').value;
+      const { total } = getCartTotals();
+      const orderNum = "#AV-" + Math.floor(1000 + Math.random() * 9000);
+
+      document.getElementById("escrowForm").classList.add("hidden");
+      document.getElementById("escrowSuccessBox").classList.remove("hidden");
+      document.getElementById("escrowOrderCode").textContent = orderNum;
+      document.getElementById("escrowSuccessSummary").textContent =
+        `${tg} profili uchun ${formatSum(total)} miqdoridagi Escrow buyurtma (${method}) ro'yxatga olindi.`;
+
+      escrowCart = [];
+      promoApplied = false;
+      document.getElementById("promoCodeInput").value = "";
+      renderEscrowCart();
+    }
+
+    function resetEscrowModal() {
+      closeEscrowModal();
+      toggleEscrowCart(false);
+    }
+
+    // 9. AKKAUNT BAHOLASH KALKULYATORI
+    function calcValuation() {
+      const lvl = Number(document.getElementById("valLevel").value) || 0;
+      const mythic = Number(document.getElementById("valMythic").value) || 0;
+      const weapon = Number(document.getElementById("valWeapon").value) || 0;
+      const rank = Number(document.getElementById("valRank").value) || 0;
+      const total = lvl + mythic + weapon + rank;
+      document.getElementById("valuationResult").textContent = formatSum(total);
+    }
+
+    function submitValuationRequest() {
+      const contact = (document.getElementById("valContact").value || "").trim();
+      const priceText = document.getElementById("valuationResult").textContent;
+      if (!contact) {
+        showNotice("Iltimos, Telegram username yoki telefon raqamingizni kiriting", "error");
+        return;
+      }
+      showNotice(`So'rov qabul qilindi (${priceText}). Tez orada ${contact} bilan bog'lanamiz!`, "success");
+      document.getElementById("valContact").value = "";
+    }
+
+    // 10. FAQ TOGGLE
+    function toggleFaqItem(idx) {
+      const body = document.getElementById("faqContent" + idx);
+      const arrow = document.getElementById("faqArrow" + idx);
+      const isHidden = body.classList.contains("hidden");
+      body.classList.toggle("hidden", !isHidden);
+      arrow.style.transform = isHidden ? "rotate(180deg)" : "rotate(0deg)";
+    }
+
+    // SAHIFA YUKLANGANDA VA RESIZE QILINGANDA ISHGA TUSHIRISH
+    window.addEventListener("DOMContentLoaded", () => {
+      updateSavedBadge();
+      updateCatalogView();
+      renderEscrowCart();
+      calcValuation();
+      drawAllVaultArtworks();
+    });
+
+    window.addEventListener("resize", () => {
+      drawAllVaultArtworks();
+    });
+  </script>
+</body>
+</html>
